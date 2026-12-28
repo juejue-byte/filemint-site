@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FileMint — Offline Photo, Video, PDF &amp; Audio Converter for iPhone</title>
+  <meta name="description" content="Shrink 4K videos, convert HEIC to JPG/WebP, compress giant PDFs, and balance audio—100% on your iPhone with zero uploads or subscriptions." />
+  <link rel="icon" href="app-icon.png" />
+  <style>
+  :root {
+    --bg: #f4f8f6;
+    --card: #ffffff;
+    --well: #edf3f0;
+    --text: #111a17;
+    --muted: #4e5f59;
+    --mint: #10a375;
+    --cta: #0b845c;
+    --cta-hover: #096b4b;
+    --border: rgba(13, 36, 28, 0.08);
+    --radius: 20px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--cta); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 28px 20px 64px; }
+  header.nav {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 16px; padding-bottom: 24px;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; color: var(--text); }
+  .brand img { width: 34px; height: 34px; border-radius: 9px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  nav.links { display: flex; gap: 18px; font-size: 14px; font-weight: 600; }
+  nav.links a { color: var(--muted); }
+  nav.links a.active, nav.links a:hover { color: var(--cta); text-decoration: none; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    margin-bottom: 18px;
+    box-shadow: 0 6px 24px rgba(17, 26, 23, 0.04);
+  }
+  .pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 12px; font-weight: 600; color: #096b4b;
+    background: rgba(16, 163, 117, 0.12);
+    padding: 5px 12px; border-radius: 999px;
+  }
+  h1 { font-size: 34px; line-height: 1.15; letter-spacing: -0.02em; margin: 14px 0 12px; }
+  h2 { font-size: 20px; margin: 0 0 10px; letter-spacing: -0.01em; }
+  p.lead { font-size: 17px; color: var(--muted); margin: 0 0 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 14px; }
+  .tile { background: var(--well); border-radius: 14px; padding: 16px; }
+  .tile h3 { margin: 0 0 6px; font-size: 15px; }
+  .tile p { margin: 0; font-size: 14px; color: var(--muted); }
+  .btn {
+    display: inline-block; background: var(--cta); color: #fff;
+    font-weight: 600; font-size: 15px; padding: 12px 20px;
+    border-radius: 12px; border: none; cursor: pointer;
+  }
+  .btn:hover { background: var(--cta-hover); text-decoration: none; }
+  .btn-secondary { background: var(--well); color: var(--text); }
+  .btn-secondary:hover { background: #e0ece6; }
+  label { display: block; font-size: 13px; font-weight: 600; margin: 14px 0 6px; }
+  input, select, textarea {
+    width: 100%; padding: 11px 13px; border-radius: 11px;
+    border: 1px solid rgba(17, 26, 23, 0.15); background: #fff;
+    font: inherit; font-size: 15px; color: var(--text);
+  }
+  textarea { min-height: 120px; resize: vertical; }
+  .status { margin-top: 14px; font-size: 14px; font-weight: 600; min-height: 22px; }
+  .status.ok { color: #096b4b; }
+  .status.err { color: #b91c1c; }
+  footer {
+    margin-top: 32px; padding-top: 18px; border-top: 1px solid var(--border);
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+    font-size: 13px; color: var(--muted);
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <a class="brand" href="index.html">
+        <img src="app-icon.png" alt="FileMint icon" />
+        <span>FileMint</span>
+      </a>
+      <nav class="links">
+        <a class="active" href="index.html">Overview</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html#contact">Support</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <span class="pill">100% On-Device · Zero Uploads · Zero Subscriptions</span>
+      <h1>Shrink anything on your iPhone. Keep it private.</h1>
+      <p class="lead">
+        FileMint converts HEIC photos, shrinks 4K HDR videos to fit Chat or Email, compresses scanned PDFs, and cleans up voice audio—entirely offline using Apple hardware.
+      </p>
+      <div style="display:flex; flex-wrap:wrap; gap:10px;">
+        <a class="btn" href="support.html#contact">Contact Support</a>
+        <a class="btn btn-secondary" href="privacy.html">Read Privacy Policy</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Four clean tools, zero clutter</h2>
+      <div class="grid">
+        <div class="tile">
+          <h3>Photos</h3>
+          <p>Convert HEIC, PNG, and WebP to Balanced JPG, WebP, or Under-200 KB. Strip GPS &amp; camera info in one tap and preserve Photos dates &amp; albums.</p>
+        </div>
+        <div class="tile">
+          <h3>Videos</h3>
+          <p>Fit clips into 10 MB, 25 MB, or 80 MB presets with no-inflation caps, 10-bit HDR color preservation, and optional standard color conversion.</p>
+        </div>
+        <div class="tile">
+          <h3>Documents &amp; PDFs</h3>
+          <p>Smart PDF compression shrinks heavy scans while keeping text sharp. Combine photos into multi-page PDFs, or merge and split pages offline.</p>
+        </div>
+        <div class="tile">
+          <h3>Audio</h3>
+          <p>Extract audio from any video, balance quiet recordings automatically to -14 LUFS, toggle mono for speech, and export M4A or WAV.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Honest pricing</h2>
+      <p style="margin:0; color: var(--muted);">
+        Use FileMint free every day (up to 3 exports per day) with zero watermarks and zero ads. Unlock unlimited conversions and batch exports forever with a single one-time Lifetime Pro purchase—no weekly or monthly subscriptions, ever.
+      </p>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 FileMint</span>
+      <div style="display:flex; gap:16px;">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (Apple EULA)</a>
+        <a href="support.html#contact">Support</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

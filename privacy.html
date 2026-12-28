@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — FileMint</title>
+  <link rel="icon" href="app-icon.png" />
+  <style>
+  :root {
+    --bg: #f4f8f6;
+    --card: #ffffff;
+    --well: #edf3f0;
+    --text: #111a17;
+    --muted: #4e5f59;
+    --mint: #10a375;
+    --cta: #0b845c;
+    --cta-hover: #096b4b;
+    --border: rgba(13, 36, 28, 0.08);
+    --radius: 20px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--cta); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 28px 20px 64px; }
+  header.nav {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 16px; padding-bottom: 24px;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; color: var(--text); }
+  .brand img { width: 34px; height: 34px; border-radius: 9px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  nav.links { display: flex; gap: 18px; font-size: 14px; font-weight: 600; }
+  nav.links a { color: var(--muted); }
+  nav.links a.active, nav.links a:hover { color: var(--cta); text-decoration: none; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    margin-bottom: 18px;
+    box-shadow: 0 6px 24px rgba(17, 26, 23, 0.04);
+  }
+  .pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 12px; font-weight: 600; color: #096b4b;
+    background: rgba(16, 163, 117, 0.12);
+    padding: 5px 12px; border-radius: 999px;
+  }
+  h1 { font-size: 34px; line-height: 1.15; letter-spacing: -0.02em; margin: 14px 0 12px; }
+  h2 { font-size: 20px; margin: 0 0 10px; letter-spacing: -0.01em; }
+  p.lead { font-size: 17px; color: var(--muted); margin: 0 0 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 14px; }
+  .tile { background: var(--well); border-radius: 14px; padding: 16px; }
+  .tile h3 { margin: 0 0 6px; font-size: 15px; }
+  .tile p { margin: 0; font-size: 14px; color: var(--muted); }
+  .btn {
+    display: inline-block; background: var(--cta); color: #fff;
+    font-weight: 600; font-size: 15px; padding: 12px 20px;
+    border-radius: 12px; border: none; cursor: pointer;
+  }
+  .btn:hover { background: var(--cta-hover); text-decoration: none; }
+  .btn-secondary { background: var(--well); color: var(--text); }
+  .btn-secondary:hover { background: #e0ece6; }
+  label { display: block; font-size: 13px; font-weight: 600; margin: 14px 0 6px; }
+  input, select, textarea {
+    width: 100%; padding: 11px 13px; border-radius: 11px;
+    border: 1px solid rgba(17, 26, 23, 0.15); background: #fff;
+    font: inherit; font-size: 15px; color: var(--text);
+  }
+  textarea { min-height: 120px; resize: vertical; }
+  .status { margin-top: 14px; font-size: 14px; font-weight: 600; min-height: 22px; }
+  .status.ok { color: #096b4b; }
+  .status.err { color: #b91c1c; }
+  footer {
+    margin-top: 32px; padding-top: 18px; border-top: 1px solid var(--border);
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+    font-size: 13px; color: var(--muted);
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <a class="brand" href="index.html">
+        <img src="app-icon.png" alt="FileMint icon" />
+        <span>FileMint</span>
+      </a>
+      <nav class="links">
+        <a href="index.html">Overview</a>
+        <a class="active" href="privacy.html">Privacy</a>
+        <a href="support.html#contact">Support</a>
+      </nav>
+    </header>
+
+    <article class="card">
+      <span class="pill">Effective December 27, 2026</span>
+      <h1>Privacy Policy</h1>
+      <p class="lead">FileMint is built to process your photos, videos, PDFs, and audio 100% locally on your iPhone.</p>
+
+      <h2>1. Your Files Never Leave Your Device</h2>
+      <p>
+        All photo conversion, metadata stripping, video compression, PDF optimization, and audio processing happen strictly on-device using native Apple frameworks. FileMint has no cloud upload servers and never transmits, stores, or inspects your files, photos, videos, documents, or audio recordings.
+      </p>
+
+      <h2>2. Purchases &amp; Paywall Analytics (Apple StoreKit &amp; Superwall)</h2>
+      <p>
+        Optional in-app purchases (FileMint Lifetime Pro) are processed directly by Apple through the App Store using StoreKit 2. We use <strong>Superwall</strong> to present purchase options and measure non-identifying paywall performance.
+      </p>
+      <ul>
+        <li><strong>Purchase History:</strong> Used for App Functionality (verifying Pro unlock status) and Analytics. Not linked to your identity; not used for tracking.</li>
+        <li><strong>Product Interaction:</strong> Aggregated, anonymous paywall and conversion flow counts used for Analytics. Not linked to your identity; not used for tracking.</li>
+        <li><strong>Device ID (IDFV):</strong> Anonymous app-scoped identifier used by Superwall for App Functionality and Analytics. Not linked to your identity; not used for tracking.</li>
+      </ul>
+
+      <h2>3. Zero Tracking, Zero Ads, Zero Data Selling</h2>
+      <p>
+        FileMint does not access the Advertising Identifier (IDFA), does not track you across apps or websites, displays zero third-party ads, and never sells or shares personal data with data brokers.
+      </p>
+
+      <h2>4. Local Data &amp; Controls</h2>
+      <p>
+        FileMint stores temporary converted files inside your app sandbox and saves your filename preference locally. You can clear temporary files and reset preferences anytime from <strong>Settings &rarr; Reset Local Data</strong> inside the app.
+      </p>
+
+      <h2>5. Terms of Use</h2>
+      <p>
+        Use of FileMint is governed by Apple's Standard Licensed Application End User License Agreement (EULA):
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a>.
+      </p>
+
+      <h2>6. Contact Us</h2>
+      <p>
+        Have questions about privacy or your data? Reach us directly via our <a href="support.html#contact">Support Contact Form</a>.
+      </p>
+    </article>
+
+    <footer>
+      <span>&copy; 2026 FileMint</span>
+      <div style="display:flex; gap:16px;">
+        <a href="index.html">Overview</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (Apple EULA)</a>
+        <a href="support.html#contact">Support</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
