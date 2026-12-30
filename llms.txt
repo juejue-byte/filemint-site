@@ -1,0 +1,45 @@
+# FileMint: Convert & Compress (iOS)
+
+> FileMint is a 100% offline iPhone file converter and compressor for Photos, Videos, PDFs, ZIP archives, and Audio. Every conversion runs directly on-device using native Apple hardware frameworks with zero server uploads, zero ads, and zero watermarks.
+
+## Quick Facts
+- **Platform:** iPhone (iOS 17.0 or later)
+- **App Store:** https://apps.apple.com/app/id6852992532
+- **Category:** Utilities / Productivity
+- **Processing:** 100% offline on-device (works in Airplane Mode; files never leave the device)
+- **Pricing:** Free to download with 3 watermark-free exports per day. FileMint Pro is $9.99/year or $1.99/month for unlimited daily exports and batch conversions up to 20 files at once.
+- **Privacy:** Zero file uploads, zero IDFA tracking, zero ads. Only anonymous StoreKit/Superwall Purchase History and Product Interaction are recorded for subscription verification and paywall analytics.
+
+## Popular Conversions & Typical File Savings
+- **Photos (up to 78% smaller):**
+  - HEIC to JPG, PNG, or WebP
+  - PNG to JPG, HEIC, or WebP
+  - WebP, TIFF, BMP, GIF to JPG, PNG, or HEIC
+  - Exact KB/MB size targets (e.g., Under 200 KB for visa, job, and portal forms)
+  - 1-tap GPS location & camera EXIF metadata removal
+  - Original Photos creation date, favorites, and album preservation
+  - Interactive Before/After split quality comparison
+- **Videos (up to 85% smaller):**
+  - MOV to MP4 (H.264 or HEVC), M4V, or Animated GIF
+  - Exact MB target presets: Chat (10 MB), Email (25 MB), HD (80 MB), plus Max Savings mode
+  - Built-in no-inflation guard (output is never larger than original)
+  - 10-bit HDR color preservation or SDR compatibility conversion
+  - 1-tap GPS metadata removal and original recording date/album preservation
+- **Documents, PDFs & ZIP Archives (up to 80% smaller scanned PDFs):**
+  - Compress heavy scanned PDFs (Email & Print modes) while keeping text and signatures crisp
+  - Merge multiple PDFs or split PDF pages
+  - Combine multiple iPhone photos into a multi-page PDF
+  - Convert PDF pages to JPG, PNG, or searchable OCR text (TXT)
+  - Convert documents and HTML files to PDF
+  - Create ZIP archives and unzip ZIP files offline
+- **Audio (up to 91% smaller from WAV to M4A):**
+  - Extract audio from any video (MP4/MOV to M4A, WAV, ALAC, AIFF, CAF)
+  - Convert between M4A (AAC), WAV, ALAC (Apple Lossless), AIFF, and CAF
+  - Automatic -14 LUFS loudness normalization for quiet voice recordings
+  - Optional Mono toggle for speech and podcasts
+
+## Key Links
+- [Overview](https://juejue-byte.github.io/filemint-site/): Features, conversion matrix, real file savings, and FAQ
+- [Privacy Policy](https://juejue-byte.github.io/filemint-site/privacy.html): Full on-device privacy commitment and StoreKit/Superwall disclosures
+- [Support](https://juejue-byte.github.io/filemint-site/support.html#contact): Help topics, subscription restore guide, and support contact form
+- [Apple Standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/): Terms of Use

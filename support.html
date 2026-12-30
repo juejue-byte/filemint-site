@@ -4,6 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Support — FileMint</title>
+  <meta name="description" content="Get help with FileMint for iPhone: restore FileMint Pro, reclaim iPhone storage, verify offline privacy, or contact support." />
+  <link rel="canonical" href="https://juejue-byte.github.io/filemint-site/support.html" />
   <link rel="icon" href="app-icon.png" />
   <style>
   :root {
@@ -29,7 +31,7 @@
   }
   a { color: var(--cta); text-decoration: none; }
   a:hover { text-decoration: underline; }
-  .wrap { max-width: 820px; margin: 0 auto; padding: 28px 20px 64px; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 28px 20px 64px; }
   header.nav {
     display: flex; align-items: center; justify-content: space-between;
     gap: 16px; padding-bottom: 24px;
@@ -54,12 +56,20 @@
     padding: 5px 12px; border-radius: 999px;
   }
   h1 { font-size: 34px; line-height: 1.15; letter-spacing: -0.02em; margin: 14px 0 12px; }
-  h2 { font-size: 20px; margin: 0 0 10px; letter-spacing: -0.01em; }
+  h2 { font-size: 20px; margin: 0 0 12px; letter-spacing: -0.01em; }
   p.lead { font-size: 17px; color: var(--muted); margin: 0 0 20px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 14px; }
   .tile { background: var(--well); border-radius: 14px; padding: 16px; }
   .tile h3 { margin: 0 0 6px; font-size: 15px; }
   .tile p { margin: 0; font-size: 14px; color: var(--muted); }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; color: #096b4b; background: rgba(16, 163, 117, 0.14); padding: 2px 8px; border-radius: 999px; margin-bottom: 6px; }
+  table.matrix { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 14px; }
+  table.matrix th, table.matrix td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  table.matrix th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+  details.faq { border-top: 1px solid var(--border); padding: 12px 0; }
+  details.faq:first-of-type { border-top: none; padding-top: 4px; }
+  details.faq summary { font-weight: 600; cursor: pointer; font-size: 15px; }
+  details.faq p { margin: 8px 0 0; font-size: 14px; color: var(--muted); }
   .btn {
     display: inline-block; background: var(--cta); color: #fff;
     font-weight: 600; font-size: 15px; padding: 12px 20px;
@@ -83,7 +93,7 @@
     display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
     font-size: 13px; color: var(--muted);
   }
-</style>
+  </style>
 </head>
 <body>
   <div class="wrap">
@@ -104,8 +114,8 @@
       <h1>How can we help?</h1>
       <div class="grid">
         <div class="tile">
-          <h3>Restore Lifetime Pro</h3>
-          <p>Open FileMint &rarr; tap the gear icon (Settings) &rarr; tap <strong>Restore Purchases</strong> while signed in with the same Apple Account.</p>
+          <h3>Restore or Manage FileMint Pro</h3>
+          <p>Open FileMint &rarr; tap the gear icon (Settings) &rarr; tap <strong>Restore Purchases</strong> while signed in with the same Apple Account. Manage or cancel subscriptions anytime in iOS Settings &rarr; Apple Account &rarr; Subscriptions.</p>
         </div>
         <div class="tile">
           <h3>Reclaiming iPhone Storage</h3>
@@ -140,7 +150,7 @@
         <select id="topic" name="topic">
           <option value="General Help">General Help</option>
           <option value="Bug Report">Bug Report</option>
-          <option value="Purchase &amp; Restore">Purchase &amp; Restore</option>
+          <option value="Subscription &amp; Restore">Subscription &amp; Restore</option>
           <option value="Feature Request">Feature Request</option>
           <option value="Privacy Question">Privacy Question</option>
         </select>
